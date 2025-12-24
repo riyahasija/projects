@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reviews | Shelfwise</title>
+  <link rel="stylesheet" href="utilities.css">
+  <link rel="stylesheet" href="project.css">
+  <link rel="stylesheet" href="reviews.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <script src="reviews.js" defer></script>
+</head>
+<body>
+  <!--nav starts-->
+  <div id="nav-bar" class="d-flex justify-content-center">
+    <div id="logo-name" class="row">
+      <div class="text-lavender"><i class="fa-solid fa-book"></i>Shelf</div>wise
+    </div>
+
+    <div class="nav-elem">
+      <div class="icon d-flex justify-content-center align-items-center">
+        <a href="project.html" class="text-grey"><i class="fa-solid fa-house"></i></a>
+      </div>
+    </div>
+
+    <div class="nav-elem">
+      <div class="icon d-flex justify-content-center align-items-center">
+        <a href="buyrent.html" class="text-grey"><i class="fa-solid fa-bag-shopping"></i></a>
+      </div>
+    </div>
+
+    <div class="nav-elem">
+      <div class="icon d-flex justify-content-center align-items-center">
+        <i class="fa-solid fa-thumbs-up"></i>
+      </div>
+    </div>
+
+    <div class="nav-elem">
+      <div class="icon d-flex justify-content-center align-items-center">
+        <a href="login.html" class="text-grey"><i class="fa-solid fa-user"></i></a>
+      </div>
+    </div>
+
+    <div class="nav-elem">
+      <div class="icon d-flex justify-content-center align-items-center">
+        <i class="fa-solid fa-lightbulb" onclick="document.body.classList.toggle('light-mode'); this.classList.toggle('fa-lightbulb'); this.classList.toggle('fa-moon');"></i>
+      </div>
+    </div>
+  </div>
+  <!--nav ends-->
+
+  <div class="reviews-container d-flex">
+    <!-- Genre Sidebar -->
+    <div class="genre-sidebar">
+      <h3 class="text-lavender">Genres</h3>
+      <ul id="genre-list">
+        <li onclick="filterBooks('Fiction')">Fiction</li>
+        <li onclick="filterBooks('Non-Fiction')">Non-Fiction</li>
+        <li onclick="filterBooks('Fantasy')">Fantasy</li>
+        <li onclick="filterBooks('Self-Help')">Self-Help</li>
+      </ul>
+    </div>
+
+    <!-- Books Section -->
+    <div class="books-section">
+      <h2 class="section-title">Select a Book</h2>
+      <div class="cards-container" id="books-container">
+        <!-- Book cards dynamically inserted here -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Review Modal -->
+  <div id="review-modal" class="review-modal">
+    <div class="review-modal-content">
+      <span class="close-btn" onclick="closeModal()">&times;</span>
+      <h3 id="modal-title"></h3>
+      <p id="modal-review"></p>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Typing Sprint</title>
+  <link rel="stylesheet" href="typingSprint.css">
+  <link rel="stylesheet" href="utilities.css">
+  <script src="typingSprint.js" defer></script>
+</head>
+<body class="d-flex justify-content-center align-items-start">
+
+  <!-- Left section: Instructions and controls -->
+  <div id="left-part" class="d-flex-col align-items-center justify-content-start">
+    <div id="typing-manual" class="d-flex-col justify-content-center align-items-center">
+      Copy the text from the grey box into the white box as fast and as precise as you can under the given time limit before the timer runs out...!
+    </div>
+    
+    <div id="timer" class="d-flex justify-content-center align-items-center">
+       Timer: <span id="time"> 00 </span>s
+    </div>
+
+    <button id="start-button" onclick="startTyping();">Start Typing!</button>
+  </div>
+
+  <!-- Right section: Typing area -->
+  <div id="right-part" class="d-flex-col justify-content-center align-items-center">
+    <div id="title" class="d-flex justify-content-center align-items-center">
+      Typing Sprint 
+    </div>
+
+    <div id="random-words">
+      Click "Start Typing!" to begin your challenge 
+    </div>
+
+    <textarea id="input-area" placeholder="Enter your text here..."></textarea>
+
+    <div id="result">Words per minute: <span id="wpm">0</span></div>
+  </div>
+
+</body>
+</html>

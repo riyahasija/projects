@@ -1,0 +1,43 @@
+body {
+  margin: 0;
+  background: url(https://www.gamehub.hr/images/social.png);
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+/* Center the grid */
+.game-grid {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  left:400px;
+  flex-wrap: wrap;
+  gap: 25px;
+  max-width: 550px;
+  margin: 60px auto;
+  justify-items: center;
+  height:100%;
+}
+
+/* Image Card Style */
+.game-card {
+  width: 180px;
+  height: 180px;
+  border-radius: 22px;
+  object-fit: cover;
+  transition: transform 0.2s ease;
+  cursor: pointer;
+}
+
+.game-card:hover {
+  transform: scale(1.08);
+}
+
+/* Footer */
+footer {
+  margin-top: 50px;
+  padding: 20px;
+  font-size: 18px;
+  color: white;
+}

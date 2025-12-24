@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Whac A Mole</title>
+  <link rel="stylesheet" href="whacAMole.css">
+  <link rel="stylesheet" href="utilities.css">
+  <script src="whacAMole.js" defer></script>
+</head>
+<body class="d-flex-col justify-content-center align-items-center">
+<div id="hammer-cursor"></div>
+
+  <!-- Title -->
+  <div id="title" class="d-flex justify-content-center align-items-center">
+    Whac A Mole
+  </div>
+
+  <!-- Scoreboard -->
+  <div id="scoreboard" class="d-flex justify-content-center align-items-center">
+    <div>Score: <span id="score">0</span></div>
+    <div class="timer">Time: <span id="time">_</span>s</div>
+  </div>
+
+  <!-- Game Area -->
+  <div id="mole-container">
+    <div class="mole-hole" id="1">
+  <div class="mole">
+    <div class="mole-head">
+      <div class="mole-ears">
+        <div class="ear"></div>
+        <div class="ear"></div>
+      </div>
+      <div class="mole-eyes">
+        <div class="eye"></div>
+        <div class="eye"></div>
+      </div>
+      <div class="mole-nose"></div>
+      <div class="mole-teeth"></div>
+    </div>
+  </div>
+</div>
+    <div class="mole-hole" id="2">
+  <div class="mole">
+    <div class="mole-head">
+      <div class="mole-ears">
+        <div class="ear"></div>
+        <div class="ear"></div>
+      </div>
+      <div class="mole-eyes">
+        <div class="eye"></div>
+        <div class="eye"></div>
+      </div>
+      <div class="mole-nose"></div>
+      <div class="mole-teeth"></div>
+    </div>
+  </div>
+</div>
+<div class="mole-hole" id="3">
+  <div class="mole">
+    <div class="mole-head">
+      <div class="mole-ears">
+        <div class="ear"></div>
+        <div class="ear"></div>
+      </div>
+      <div class="mole-eyes">
+        <div class="eye"></div>
+        <div class="eye"></div>
+      </div>
+      <div class="mole-nose"></div>
+      <div class="mole-teeth"></div>
+    </div>
+  </div>
+</div>
+<div class="mole-hole" id="4">
+  <div class="mole">
+    <div class="mole-head">
+      <div class="mole-ears">
+        <div class="ear"></div>
+        <div class="ear"></div>
+      </div>
+      <div class="mole-eyes">
+        <div class="eye"></div>
+        <div class="eye"></div>
+      </div>
+      <div class="mole-nose"></div>
+      <div class="mole-teeth"></div>
+    </div>
+  </div>
+</div>
+<div class="mole-hole" id="5">
+  <div class="mole">
+    <div class="mole-head">
+      <div class="mole-ears">
+        <div class="ear"></div>
+        <div class="ear"></div>
+      </div>
+      <div class="mole-eyes">
+        <div class="eye"></div>
+        <div class="eye"></div>
+      </div>
+      <div class="mole-nose"></div>
+      <div class="mole-teeth"></div>
+    </div>
+  </div>
+</div>
+<div class="mole-hole" id="6">
+  <div class="mole">
+    <div class="mole-head">
+      <div class="mole-ears">
+        <div class="ear"></div>
+        <div class="ear"></div>
+      </div>
+      <div class="mole-eyes">
+        <div class="eye"></div>
+        <div class="eye"></div>
+      </div>
+      <div class="mole-nose"></div>
+      <div class="mole-teeth"></div>
+    </div>
+  </div>
+</div>
+<div class="mole-hole" id="7">
+  <div class="mole">
+    <div class="mole-head">
+      <div class="mole-ears">
+        <div class="ear"></div>
+        <div class="ear"></div>
+      </div>
+      <div class="mole-eyes">
+        <div class="eye"></div>
+        <div class="eye"></div>
+      </div>
+      <div class="mole-nose"></div>
+      <div class="mole-teeth"></div>
+    </div>
+  </div>
+</div>
+<div class="mole-hole" id="8">
+  <div class="mole">
+    <div class="mole-head">
+      <div class="mole-ears">
+        <div class="ear"></div>
+        <div class="ear"></div>
+      </div>
+      <div class="mole-eyes">
+        <div class="eye"></div>
+        <div class="eye"></div>
+      </div>
+      <div class="mole-nose"></div>
+      <div class="mole-teeth"></div>
+    </div>
+  </div>
+</div>
+<div class="mole-hole" id="9">
+  <div class="mole">
+    <div class="mole-head">
+      <div class="mole-ears">
+        <div class="ear"></div>
+        <div class="ear"></div>
+      </div>
+      <div class="mole-eyes">
+        <div class="eye"></div>
+        <div class="eye"></div>
+      </div>
+      <div class="mole-nose"></div>
+      <div class="mole-teeth"></div>
+    </div>
+  </div>
+</div>
+
+  </div>
+
+  <!-- Start Button -->
+  <div class="d-flex justify-content-center align-items-center">
+    <button id="start-btn" onclick="game();">Start Game</button>
+  </div>
+
+</body>
+</html>

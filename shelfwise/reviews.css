@@ -1,0 +1,140 @@
+/* Layout */
+.reviews-container {
+  display: flex;
+  margin-top: 100px;
+}
+
+/* Sidebar */
+.genre-sidebar {
+  width: 200px;
+  background-color: #1f1f2e;
+  padding: 20px;
+  border-radius: 10px;
+  margin-left: 20px;
+  height: calc(100vh - 120px);
+}
+
+body.light-mode .genre-sidebar {
+  background-color: #e0e0e0;
+}
+
+.genre-sidebar h3 {
+  margin-bottom: 20px;
+}
+
+.genre-sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.genre-sidebar li {
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 5px;
+  color: #ccc;
+  margin-bottom: 8px;
+  transition: 0.3s;
+}
+
+.genre-sidebar li:hover {
+  background-color: #c689ff;
+  color: white;
+}
+
+body.light-mode .genre-sidebar li:hover {
+  background-color: #7f4fff;
+  color: white;
+}
+
+/* Books Section */
+.books-section {
+  flex: 1;
+  padding: 20px;
+}
+
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.book-card {
+  background-color: #1f1f2e;
+  width: 160px;
+  padding: 10px;
+  border-radius: 8px;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+body.light-mode .book-card {
+  background-color: #fff;
+  color: #333;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+.book-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.book-card h4 {
+  margin: 10px 0 5px 0;
+  font-size: 1rem;
+}
+
+.book-card button {
+  margin-top: 5px;
+  padding: 5px 8px;
+  border: none;
+  background-color: #c689ff;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.book-card button:hover {
+  background-color: #7f4fff;
+}
+
+/* Modal */
+.review-modal {
+  display: none;
+  position: fixed;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0,0,0,0.7);
+}
+
+.review-modal-content {
+  background-color: #1f1f2e;
+  margin: 10% auto;
+  padding: 20px;
+  border-radius: 10px;
+  width: 50%;
+  color: white;
+}
+
+body.light-mode .review-modal-content {
+  background-color: #fff;
+  color: #333;
+}
+
+.close-btn {
+  color: #aaa;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.close-btn:hover {
+  color: #c689ff;
+}

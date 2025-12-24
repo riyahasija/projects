@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Shelfwise — Buy / Rent</title>
+  <link rel="stylesheet" href="project.css" />
+  <link rel="stylesheet" href="buyrent.css" />
+  <link rel="stylesheet" href="utilities.css">
+  <script src="script.js" defer></script>
+  <script src="buyrent.js" defer></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+  <!--nav starts-->
+    <div id="nav-bar" class="d-flex justify-content-center">
+      <div class="row" id="logo">
+      <!-- <img src="https://images.pexels.com/photos/1029141/pexels-photo-1029141.jpeg" alt="Not found" height="80px" style="border-radius: 10px;"> -->
+       
+  </div>
+  <div id="logo-name" class="row">
+  <div class="text-lavender"><i class="fa-solid fa-book"></i>Shelf</div>wise
+  </div>
+  <input id="searchbar" placeholder="Search books..." class="d-flex justify-content-center align-items-center" oninput="handleSearch(this.value)">
+
+  </input>
+    <div class="nav-elem">
+      <div class="bulb"></div>
+      <div class="spotlight"></div>
+      <div class="icon d-flex justify-content-center align-items-center">
+      <a href="project.html" class="text-grey" target="_blank"><i class="fa-solid fa-house"></i></a>
+      <!-- <div class="comment-box d-flex justify-content-center align-items-center">Home</div> -->
+      </div>
+    </div>
+      
+    <div class="nav-elem">
+      <div class="bulb"></div>
+      <div class="spotlight"></div>
+      <div class="icon d-flex justify-content-center align-items-center">
+        <a href="buyrent.html" class="text-grey" target="_blank"><i class="fa-solid fa-bag-shopping"></i></a>
+        
+
+        <!-- <div class="comment-box d-flex justify-content-center align-items-center">Buy</div> -->
+      </div>
+    </div>
+      
+    <div class="nav-elem">
+      <div class="bulb"></div>
+      <div class="spotlight"></div>
+      <div class="icon d-flex justify-content-center align-items-center">
+        <a href="reviews.html" class="text-grey" target="_blank"><i class="fa-solid fa-thumbs-up"></i></a>
+        <!-- <div class="comment-box d-flex justify-content-center align-items-center">Review</div> -->
+      </div>
+    </div>
+    <div class="nav-elem">
+      <div class="bulb"></div>
+      <div class="spotlight"></div>
+      <div class="icon d-flex justify-content-center align-items-center">
+        <a href="login.html" class="text-grey" target="_blank"><i class="fa-solid fa-user"></i></a>
+        <!-- <div class="comment-box d-flex justify-content-center align-items-center">Review</div> -->
+      </div>
+    </div>
+    <div class="nav-elem">
+      <div class="bulb"></div>
+      <div class="spotlight"></div>
+      <div class="icon d-flex justify-content-center align-items-center">
+        <i class="fa-solid fa-lightbulb" onclick="document.body.classList.toggle('light-mode');this.classList.toggle('fa-lightbulb');
+        this.classList.toggle('fa-moon');"></i>
+        <!-- <div class="comment-box d-flex justify-content-center align-items-center">About Us</div> -->
+      </div>
+    </div>
+  </div>
+</div>
+<!--nav ends--> 
+  <main class="buyrent-main" style="padding:100px 20px;">
+    <h2 class="section-title">Buy or Rent Books</h2>
+    <div style="display:flex;gap:18px;align-items:flex-start;">
+      <div id="catalog" class="catalog-grid"></div>
+      <aside class="cart-panel" id="cart-panel">
+        <h3>Your Cart</h3>
+        <ul id="cart-list"></ul>
+        <div class="cart-actions">
+          <button id="clear-cart">Clear</button>
+          <button id="checkout">Checkout</button>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">© Shelfwise</footer>
+</body>
+</html>
+x1

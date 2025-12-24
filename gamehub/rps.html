@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock-Paper-Scissors</title>
+    <link rel="stylesheet" href="rps.css">
+    <script src="rps.js" defer></script>
+</head>
+<body>
+    <div id="final-result">
+    </div>
+    <div id="main-container">
+        <div id="timer">
+        <div>00:0</div>
+        <div id="counter"></div>
+        </div>
+        <div id="message">
+            You have only 10 secs to make a choice!
+        </div>
+        <h1>Rock,Paper,Scissors...SHOOT!</h1>
+        <div class="option-container">
+            <div class="vs-div" id="computer-div">Computer</div>
+            <div>V/S</div>
+            <div class="vs-div" id="user-div">You</div>
+        </div>
+        <br>
+        
+        <br>
+        <div class="result"></div>
+        <div class="option-container">
+            <button class="options" onclick="decisionMaking('Rock🪨');this.setAttribute('style','background-color:rgb(241, 141, 141);');setTimeout(()=>{this.setAttribute('style','background-color:white;')},1000);">Rock🪨</button>
+            <button class="options" onclick="decisionMaking('Paper📄');this.setAttribute('style','background-color:rgb(241, 141, 141);');setTimeout(()=>{this.setAttribute('style','background-color:white;')},1000);">Paper📄</button>
+            <button class="options" onclick="decisionMaking('Scissors✂️');this.setAttribute('style','background-color:rgb(241, 141, 141);');setTimeout(()=>{this.setAttribute('style','background-color:white;')},1000);">Scissors✂️</button>
+        </div>
+        <div id="choice" onclick="enableOptions();">
+           Click here to Play again!
+        </div>
+        <div id="computer-score">
+            <div>Computer's Score:</div>
+            <div id="computer-score-result">0</div>
+        </div>
+        <div id="score">
+            <div>Your Score:</div>
+            <div id="score-result">0</div>
+        </div>
+    </div>
+</body>
+</html>

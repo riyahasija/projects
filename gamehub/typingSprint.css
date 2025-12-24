@@ -1,0 +1,133 @@
+body {
+  background-color: #1e1e1e;
+  color: #F5F5F5;
+  padding: 50px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  justify-content: space-between;
+  gap: 100px;
+}
+
+/* Left section */
+#left-part {
+  width: 35%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Instruction box */
+#typing-manual {
+  width: 100%;
+  background-color: #2e2e2e;
+  color: #e0e0e0;
+  height: 150px;
+  border-radius: 10px;
+  font-size: 1.05rem;
+  text-align: center;
+  padding: 20px;
+  line-height: 1.5rem;
+  margin-bottom: 30px;
+}
+
+/* Timer display */
+#timer {
+  width: 80%;
+  height: 45px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  background-color: #2e2e2e;
+  border-radius: 8px;
+  color: #F4CE14;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+/* Start button */
+#start-button {
+  width: 80%;
+  height: 45px;
+  border: none;
+  background-color: #F4CE14;
+  color: #1e1e1e;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+#start-button:hover {
+  background-color: #FFD60A;
+  transform: scale(1.05);
+}
+
+/* Right section */
+#right-part {
+  width: 55%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Title bar */
+#title {
+  width: 80%;
+  background-color: #F4CE14;
+  height: 50px;
+  border-radius: 12px;
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #1e1e1e;
+  margin-bottom: 20px;
+  box-shadow: 0 0 10px rgba(244, 206, 20, 0.3);
+}
+
+/* Random text box */
+#random-words {
+  width: 80%;
+  background-color: #2e2e2e;
+  color: #F5F5F5;
+  height: 200px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+  font-size: 1.05rem;
+  padding: 15px 20px;
+  line-height: 1.5rem;
+  overflow-y: auto;
+  box-shadow: inset 0 0 5px rgba(255, 255, 255, 0.1);
+}
+
+/* Typing area */
+#input-area {
+  height: 200px;
+  width: 80%;
+  border-radius: 10px;
+  background-color: #FDFDFD;
+  color: #1e1e1e;
+  font-size: 1.05rem;
+  border: 3px solid #F4CE14;
+  outline: none;
+  padding: 10px 15px;
+  resize: none;
+  transition: 0.3s;
+}
+
+#input-area:focus {
+  border-color: #FFD60A;
+  box-shadow: 0 0 10px #F4CE14;
+}
+
+/* Result section */
+#result {
+  width: 80%;
+  text-align: center;
+  margin-top: 20px;
+  background-color: #2e2e2e;
+  color: #F4CE14;
+  font-size: 1.3rem;
+  font-weight: bold;
+  border-radius: 10px;
+  padding: 10px 0;
+  box-shadow: 0 0 8px rgba(244, 206, 20, 0.3);
+}

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Math Game</title>
+  <link rel="stylesheet" href="mathGame.css">
+  <link rel="stylesheet" href="utilities.css">
+  <script src="mathGame.js" defer></script>
+</head>
+<body class="d-flex justify-content-center align-items-center">
+  <div id="container" class="d-flex-col justify-content-center align-items-center">
+    <div id="title">Maths Quiz</div>
+
+    <div id="score-board" class="d-flex justify-content-between">
+      <div class="d-flex">Score: <div id="score">0</div></div>
+      <div class="d-flex">Time: <div id="timer">30s</div></div>
+    </div>
+
+    <div id="question-screen" class="d-flex justify-content-center align-items-center">
+      <div id="num1">9</div>
+      <div id="op">+</div>
+      <div id="num2">2</div>
+      <div>=</div>
+      <div id="question-mark">?</div>
+    </div>
+
+    <div id="answer-options" class="d-flex justify-content-between">
+      <button class="option"></button>
+      <button class="option"></button>
+      <button class="option"></button>
+      <button class="option"></button>
+    </div>
+
+    <button id="next-btn" onclick="startGame();">Start Game!</button>
+  </div>
+</body>
+</html>
